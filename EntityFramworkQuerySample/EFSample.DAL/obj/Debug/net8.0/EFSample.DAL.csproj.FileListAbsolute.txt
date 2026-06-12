@@ -1,0 +1,15 @@
+C:\Users\AmjadCenter\source\repos\EntityFramworkQuerySample\EFSample.DAL\bin\Debug\net8.0\EFSample.DAL.deps.json
+C:\Users\AmjadCenter\source\repos\EntityFramworkQuerySample\EFSample.DAL\bin\Debug\net8.0\EFSample.DAL.dll
+C:\Users\AmjadCenter\source\repos\EntityFramworkQuerySample\EFSample.DAL\bin\Debug\net8.0\EFSample.DAL.pdb
+C:\Users\AmjadCenter\source\repos\EntityFramworkQuerySample\EFSample.DAL\bin\Debug\net8.0\EfSampleEntity.dll
+C:\Users\AmjadCenter\source\repos\EntityFramworkQuerySample\EFSample.DAL\bin\Debug\net8.0\EfSampleEntity.pdb
+C:\Users\AmjadCenter\source\repos\EntityFramworkQuerySample\EFSample.DAL\obj\Debug\net8.0\EFSample.DAL.csproj.AssemblyReference.cache
+C:\Users\AmjadCenter\source\repos\EntityFramworkQuerySample\EFSample.DAL\obj\Debug\net8.0\EFSample.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AmjadCenter\source\repos\EntityFramworkQuerySample\EFSample.DAL\obj\Debug\net8.0\EFSample.DAL.AssemblyInfoInputs.cache
+C:\Users\AmjadCenter\source\repos\EntityFramworkQuerySample\EFSample.DAL\obj\Debug\net8.0\EFSample.DAL.AssemblyInfo.cs
+C:\Users\AmjadCenter\source\repos\EntityFramworkQuerySample\EFSample.DAL\obj\Debug\net8.0\EFSample.DAL.csproj.CoreCompileInputs.cache
+C:\Users\AmjadCenter\source\repos\EntityFramworkQuerySample\EFSample.DAL\obj\Debug\net8.0\EFSample.D030A68C.Up2Date
+C:\Users\AmjadCenter\source\repos\EntityFramworkQuerySample\EFSample.DAL\obj\Debug\net8.0\EFSample.DAL.dll
+C:\Users\AmjadCenter\source\repos\EntityFramworkQuerySample\EFSample.DAL\obj\Debug\net8.0\refint\EFSample.DAL.dll
+C:\Users\AmjadCenter\source\repos\EntityFramworkQuerySample\EFSample.DAL\obj\Debug\net8.0\EFSample.DAL.pdb
+C:\Users\AmjadCenter\source\repos\EntityFramworkQuerySample\EFSample.DAL\obj\Debug\net8.0\ref\EFSample.DAL.dll
